@@ -37,7 +37,7 @@ class Plant:
     def get_height(self) -> float:
         return self._height
 
-    def get_name(self) -> None:
+    def get_name(self) -> str:
         return self._name
 
 
